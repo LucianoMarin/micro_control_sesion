@@ -15,9 +15,6 @@ WORKDIR /app
 COPY --from=build /app/target/*.jar app.jar
 
 
-COPY Wallet_fullstackIII /app/wallet
-ENV TNS_ADMIN=/app/wallet
-
 EXPOSE 8080
 
 ENTRYPOINT ["java", "-jar", "/app/app.jar"]
